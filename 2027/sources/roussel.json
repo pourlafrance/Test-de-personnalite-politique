@@ -1,7 +1,7 @@
 {
  "candidat": "Fabien Roussel",
  "parti": "Parti communiste français",
- "date_recherche": "2026-11-08",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré. Les adhérents du PCF, consultés du 3 au 6 septembre 2026, ont validé sa candidature à l'élection présidentielle de 2027 à 72,06 % des suffrages exprimés (communiqué pcf.fr du 6 septembre 2026, « le PCF propose donc la candidature de Fabien Roussel à l’élection présidentielle de 2027 »). Le 15 septembre 2026, à la Fête de l'Humanité, il déclare « en 2027 il faut gagner ». Le 7 novembre 2026, la déclaration du Conseil national du PCF indique être « pleinement engagé dans la campagne présidentielle aux côtés de Fabien Roussel ». Site de campagne : fabienroussel2027.fr. Dernière source consultée : 7 novembre 2026 ; aucune source sur un retrait n'a été trouvée.",
   "sources": [
@@ -11,9 +11,9 @@
    "https://fabienroussel2027.fr/"
   ]
  },
- "positions_documentees": 16,
+ "positions_documentees": 19,
  "positions_total": 62,
- "programme_officiel_publie": false,
+ "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
  "positions": [
   {
@@ -26,13 +26,22 @@
    "date_source": "2026-07-08"
   },
   {
+   "question_id": 2,
+   "question": "L'âge légal de départ à la retraite doit être abaissé pour les carrières longues.",
+   "theme": "Économie",
+   "valeur": 2,
+   "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+   "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+   "date_source": "2026-11-20"
+  },
+  {
    "question_id": 3,
    "question": "Le Salaire Minimum Interprofessionnel de Croissance (SMIC) doit être significativement augmenté.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "avec un Smic à 2 000 euros brut",
-   "url": "https://www.pcf.fr/reprendre_main_sur_argent_extraits_discours_roussel_fdh24",
-   "date_source": "2024-09-18"
+   "citation": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.",
+   "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 4,
@@ -48,18 +57,27 @@
    "question": "La France doit protéger ses industries stratégiques de la concurrence internationale.",
    "theme": "Économie",
    "valeur": 1,
-   "citation": "Travaillons aux moyens de ré industrialiser nos pays. Remettons en cause les traités de libre-échange européens.",
-   "url": "https://www.pcf.fr/conference_europeenne_discours_fabien_roussel",
-   "date_source": "2025-05-06"
+   "citation": "le retour en France des productions essentielles et l'interdiction de délocaliser pour les entreprises qui reçoivent de l'argent public",
+   "url": "https://www.fabienroussel2027.fr/pages/4d34JHC5hVtVk7qm5rShwk/doublement-de-la-production-industrielle",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 7,
    "question": "L'État est trop présent dans la vie économique et doit laisser davantage de place à l'initiative privée.",
    "theme": "Économie",
    "valeur": -2,
-   "citation": "nationalisation, planification, socialisation, voilà la triple perspective que nous mettrons en place pour notre pays",
-   "url": "https://www.pcf.fr/40e_congres_discours_de_cloture_de_fabien_roussel",
-   "date_source": "2026-07-08"
+   "citation": "par la nationalisation des banques et des industries stratégiques, pour que l'argent serve à produire plutôt qu'à spéculer",
+   "url": "https://www.fabienroussel2027.fr/pages/4d34JHC5hVtVk7qm5rShwk/doublement-de-la-production-industrielle",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 12,
+   "question": "La France doit recruter davantage de forces de l'ordre.",
+   "theme": "Sécurité",
+   "valeur": 1,
+   "citation": "Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité",
+   "url": "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 16,
@@ -75,9 +93,18 @@
    "question": "L'énergie nucléaire doit rester une composante importante du mix énergétique français.",
    "theme": "Écologie",
    "valeur": 2,
-   "citation": "Il y a l'énergie nucléaire qui doit être développée largement si nous voulons demain engager concrètement l'électrification du pays",
-   "url": "https://www.pcf.fr/discours_de_fabien_roussel_fete_huma_31",
-   "date_source": "2026-06-02"
+   "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+   "url": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 21,
+   "question": "L'État doit construire massivement des logements sociaux pour répondre à la crise du logement.",
+   "theme": "Santé & Social",
+   "valeur": 2,
+   "citation": "deux millions de logements seraient produits en cinq ans, dont 200 000 logements sociaux par an",
+   "url": "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 22,
@@ -111,9 +138,9 @@
    "question": "La France doit augmenter significativement son budget de défense nationale.",
    "theme": "International",
    "valeur": -2,
-   "citation": "mais il y a 36 milliards d'euros pour le budget de la Défense. A cela, nous disons non ! Pas d'argent pour les bombes !",
-   "url": "https://www.pcf.fr/discours_de_fabien_roussel_fete_huma_31",
-   "date_source": "2026-06-02"
+   "citation": "Fabien Roussel propose de geler les budgets militaires.",
+   "url": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 31,
@@ -138,9 +165,9 @@
    "question": "Les industries énergétiques et les transports doivent être renationalisés.",
    "theme": "Économie",
    "valeur": 1,
-   "citation": "EDF, GDF, Total doivent redevenir des entreprises publiques nationales au service de l'État",
-   "url": "https://www.pcf.fr/discours_de_fabien_roussel_fete_huma_31",
-   "date_source": "2026-06-02"
+   "citation": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie",
+   "url": "https://www.fabienroussel2027.fr/pages/JgoLaLrCL6n086RbfUetD/nationalisation-de-totalenergies",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 51,
@@ -156,9 +183,15 @@
    "question": "La France doit rester dans le commandement intégré de l'Organisation du Traité de l'Atlantique Nord (OTAN).",
    "theme": "International",
    "valeur": -2,
-   "citation": "Oui, la France a les moyens de sortir à court terme du commandement intégré de l’OTAN",
-   "url": "https://www.pcf.fr/conference_europeenne_discours_fabien_roussel",
-   "date_source": "2025-05-06"
+   "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
+   "url": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+   "date_source": "2026-12-02"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-11-20",
+  "url": "https://www.fabienroussel2027.fr/",
+  "description": "20 mesures detaillees sur le site de campagne (pages mises en ligne/modifiees le 2026-11-20, OTAN le 2026-12-02). Pas encore de programme complet."
+ }
 }

@@ -1,7 +1,7 @@
 {
  "candidat": "David Lisnard",
  "parti": "Nouvelle Énergie",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré à l'élection présidentielle de 2027. Annonce le 31 mars 2026 sur France 2 (confirmée dans l'article du parti du 2 avril 2026), avec démission des Républicains remise à Bruno Retailleau ; lancement de campagne lors d'un grand meeting à Saint-Raphaël début juillet 2026 (articles du 2026-07-10) ; le 2 septembre 2026, il déclare à l'AFP avoir atteint 500 promesses de parrainage d'élus, à confirmer lors de la période officielle en 2027. Il maintient sa proposition de primaire ouverte à droite et au centre (3 septembre 2026). Un directeur de campagne a été nommé (article du 2026-07-02). Aucune investiture officielle ni validation par le Conseil constitutionnel n'existe à la date de recherche.",
   "sources": [
@@ -11,7 +11,7 @@
    "https://www.unenouvelleenergie.fr/david-lisnard-franchit-le-cap-des-500-promesses-de-parrainage-pour-2027/"
   ]
  },
- "positions_documentees": 29,
+ "positions_documentees": 32,
  "positions_total": 62,
  "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
@@ -58,7 +58,7 @@
    "theme": "Économie",
    "valeur": 2,
    "citation": "Je veux rompre avec l’étatisme et la bureaucratie qui paralysent la France.",
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "url": "https://web.archive.org/web/20251012114418/https://www.unenouvelleenergie.fr/notre-programme/",
    "date_source": "2026-09-25"
   },
   {
@@ -125,6 +125,15 @@
    "date_source": "2026-09-25"
   },
   {
+   "question_id": 19,
+   "question": "Le système de santé doit rester entièrement public, sans aucune privatisation.",
+   "theme": "Santé & Social",
+   "valeur": -1,
+   "citation": "Les Français conserveraient la possibilité de choisir l’Assurance maladie comme guichet unique ou de recourir à un organisme d’assurance privé à but non lucratif, soumis à une obligation d’accueil de tous les patients, sans sélection.",
+   "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+   "date_source": "2026-12-18"
+  },
+  {
    "question_id": 21,
    "question": "L'État doit construire massivement des logements sociaux pour répondre à la crise du logement.",
    "theme": "Santé & Social",
@@ -175,7 +184,7 @@
    "theme": "Valeurs",
    "valeur": 2,
    "citation": "Notre pays a besoin d’un sursaut. Je veux rompre avec l’étatisme et la bureaucratie qui paralysent la France.",
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "url": "https://web.archive.org/web/20251012114418/https://www.unenouvelleenergie.fr/notre-programme/",
    "date_source": "2026-09-25"
   },
   {
@@ -192,9 +201,9 @@
    "question": "L'école doit davantage valoriser la discipline, l'effort et l'autorité des enseignants.",
    "theme": "Éducation",
    "valeur": 2,
-   "citation": "nous rétablirons l’autorité du professeur, le primat du cours sur l’animation, et la logique de progression sur celle du ressenti",
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
-   "date_source": "2026-09-25"
+   "citation": "Ma ligne tient en trois principes : rétablir la discipline, rendre de la liberté et supprimer l’idéologie.",
+   "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+   "date_source": "2026-12-18"
   },
   {
    "question_id": 36,
@@ -251,13 +260,31 @@
    "date_source": "2025-01-16"
   },
   {
+   "question_id": 50,
+   "question": "La Procréation Médicalement Assistée (PMA) doit être ouverte à toutes les femmes, y compris les femmes célibataires.",
+   "theme": "Société",
+   "valeur": 1,
+   "citation": "La PMA est désormais ouverte aux couples hétérosexuels, aux femmes seules et aux couples de femmes. Je ne pense pas que l’on puisse revenir sur ce droit.",
+   "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+   "date_source": "2026-12-18"
+  },
+  {
    "question_id": 51,
    "question": "La Gestation Pour Autrui (GPA) doit rester totalement interdite en France.",
    "theme": "Société",
    "valeur": 2,
-   "citation": "Je pense que la GPA est contraire à un principe fondamental de la société libérale : la dignité du corps humain.",
-   "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-la-grande-interview-il-faut-augmenter-le-salaire-net-et-cotiser-moins-pour-gagner-plus/",
-   "date_source": "2026-05-29"
+   "citation": "Je suis strictement opposé à toute forme de GPA.",
+   "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+   "date_source": "2026-12-18"
+  },
+  {
+   "question_id": 55,
+   "question": "La France doit rester dans le commandement intégré de l'Organisation du Traité de l'Atlantique Nord (OTAN).",
+   "theme": "International",
+   "valeur": 1,
+   "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent.",
+   "url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date_source": "2026-12-18"
   },
   {
    "question_id": 56,
@@ -277,5 +304,11 @@
    "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
    "date_source": "2026-09-25"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-12-18",
+  "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+  "description": "Programme thématique sur notre-programme/ ; mesures présidentielles détaillées au meeting de Lyon (13/12/2026), compte rendu officiel du 18/12/2026. Pas de document programme unique trouvé (lisnard2027.fr ne contient qu'une page d'accueil)."
+ }
 }

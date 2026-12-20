@@ -2,27 +2,31 @@
 
 Partie du projet [Test de personnalité politique](../).
 
-## Statut : édition provisoire
+## Statut : en attente de la déclaration de tous les candidats
 
-Aucun programme officiel de campagne n'est encore publié (mise à jour du 25 septembre 2026). Les positions
-affichées reposent **uniquement sur des sources publiques citées**, datées de 2024 ou après. Elles sont incomplètes :
-une position non documentée est **exclue du calcul** (elle n'est jamais remplacée par une valeur neutre) et le nombre
-de positions comparées est affiché pour chaque candidat. Ne pas utiliser cette édition comme référence définitive.
+Mise à jour du 20 décembre 2026. Tous les candidats ne sont pas encore déclarés et tous n'ont pas publié leur programme.
+Les positions affichées reposent **uniquement sur des sources publiques citées**, datées de 2024 ou après, en priorité
+les programmes officiels lorsqu'ils sont publiés. Une position non documentée est **exclue du calcul** (elle n'est
+jamais remplacée par une valeur neutre) et le nombre de positions comparées est affiché pour chaque candidat.
 
-## Candidats intégrés (10)
+## Candidats intégrés (14)
 
-| Candidat | Parti | Positions documentées |
-|----------|-------|-----------------------|
-| Gabriel Attal | Renaissance | 17 / 62 |
-| Juan Branco | Les Ruches | 25 / 62 |
-| Nicolas Dupont-Aignan | Debout la France | 37 / 62 |
-| Marine Le Pen | Rassemblement national | 18 / 62 |
-| David Lisnard | Nouvelle Énergie | 31 / 62 |
-| Jean-Luc Mélenchon | La France insoumise | 42 / 62 |
-| Édouard Philippe | Horizons | 19 / 62 |
-| Florian Philippot | Les Patriotes | 17 / 62 |
-| Bruno Retailleau | Les Républicains | 30 / 62 |
-| Éric Zemmour | Reconquête | 17 / 62 |
+| Candidat | Parti | Positions documentées | Programme publié (20/12/2026) |
+|----------|-------|-----------------------|-------------------------------|
+| Gabriel Attal | Renaissance | 21 / 62 | oui, en tout ou partie |
+| Juan Branco | Les Ruches | 25 / 62 | oui, en tout ou partie |
+| Nicolas Dupont-Aignan | Debout la France | 39 / 62 | oui, en tout ou partie |
+| Raphaël Glucksmann | Place publique | 20 / 62 | oui, en tout ou partie |
+| Anasse Kazib | Révolution permanente | 15 / 62 | non |
+| Marine Le Pen | Rassemblement national | 20 / 62 | non |
+| David Lisnard | Nouvelle Énergie | 32 / 62 | oui, en tout ou partie |
+| Jean-Luc Mélenchon | La France insoumise | 46 / 62 | oui, en tout ou partie |
+| Édouard Philippe | Horizons | 30 / 62 | oui, en tout ou partie |
+| Florian Philippot | Les Patriotes | 20 / 62 | oui, en tout ou partie |
+| Bruno Retailleau | Les Républicains | 37 / 62 | oui, en tout ou partie |
+| Fabien Roussel | Parti communiste français | 19 / 62 | oui, en tout ou partie |
+| Dominique de Villepin | La France humaniste | 20 / 62 | oui, en tout ou partie |
+| Éric Zemmour | Reconquête | 20 / 62 | non |
 
 Classement alphabétique. Les couleurs n'ont aucun lien avec les partis.
 
@@ -55,7 +59,7 @@ explicitement mixte, -1 désaccord partiel, -2 désaccord total ferme et explici
 
 ## Limites
 
-- Couverture partielle : les programmes officiels ne sont pas publiés.
+- Couverture partielle : tous les candidats ne sont pas déclarés et tous n'ont pas publié leur programme.
 - Des positions datées de 2024 ou 2025 peuvent avoir évolué.
 - Le seuil de 15 positions est un choix éditorial, appliqué de la même manière à tous.
 
@@ -65,7 +69,8 @@ explicitement mixte, -1 désaccord partiel, -2 désaccord total ferme et explici
 - [x] Positions sourcées, vérifiées mot pour mot et relues
 - [x] Exclusion des positions non documentées du calcul
 - [ ] Intégration des candidats dont les positions seront documentées
-- [ ] Intégration des vainqueurs des primaires
-- [ ] Encodage à partir des programmes officiels de campagne
+- [x] Intégration du vainqueur de la primaire socialiste (Raphaël Glucksmann)
+- [x] Encodage à partir des programmes officiels publiés (mise à jour du 20 décembre 2026)
+- [ ] Encodage des programmes encore à paraître
 - [ ] Liste officielle du Conseil constitutionnel (mars 2027)
 - [ ] Édition définitive

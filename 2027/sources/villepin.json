@@ -1,0 +1,204 @@
+{
+ "candidat": "Dominique de Villepin",
+ "parti": "La France humaniste",
+ "date_recherche": "2026-12-20",
+ "statut_candidature": {
+  "texte": "Candidat déclaré le 20 novembre 2026 ; programme « Réussir à nouveau » (258 propositions) publié le même jour. Conclusion du programme : « C'est le sens de ma candidature. »",
+  "sources": [
+   "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/conclusion.html",
+   "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+  ]
+ },
+ "positions_documentees": 20,
+ "positions_total": 62,
+ "programme_officiel_publie": true,
+ "programme": {
+  "publie": true,
+  "date": "2026-11-20",
+  "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+  "description": "« Réussir à nouveau » : 258 propositions en 25 chapitres et 4 parties (Dire la vérité, Redresser l’État, Vivre ensemble, Continuer la France). Date = date de déclaration/publication rapportée par la presse, la page ne porte pas de date."
+ },
+ "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
+ "positions": [
+  {
+   "question_id": 1,
+   "question": "L'État doit augmenter les dépenses publiques pour améliorer les services publics, quitte à creuser davantage la dette.",
+   "theme": "Économie",
+   "valeur": -1,
+   "citation": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c’est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale.",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 3,
+   "question": "Le Salaire Minimum Interprofessionnel de Croissance (SMIC) doit être significativement augmenté.",
+   "theme": "Économie",
+   "valeur": -1,
+   "citation": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être, font courir des risques d’effets indésirables.",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 4,
+   "question": "Un Impôt sur la Fortune (ISF) doit être rétabli pour les très hauts patrimoines.",
+   "theme": "Économie",
+   "valeur": 2,
+   "citation": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 5,
+   "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
+   "theme": "Économie",
+   "valeur": 1,
+   "citation": "Supprimer les impôts de production dans le cadre de la simplification fiscale pour recréer les conditions fiscales d’une économie productive et les intégrer dans l’impôt sur les sociétés.",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 6,
+   "question": "La France doit protéger ses industries stratégiques de la concurrence internationale.",
+   "theme": "Économie",
+   "valeur": 1,
+   "citation": "Défendre un « Buy European Act » pour permettre l’orientation de la commande publique en fonction de critères de souveraineté et de […]",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 9,
+   "question": "Le droit du sol doit être supprimé ou fortement restreint.",
+   "theme": "Immigration",
+   "valeur": -1,
+   "citation": "L’hospitalité, c’est l’identité profonde et universelle de notre nation, fondée sur le droit du sol, sur le creuset républicain",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 12,
+   "question": "La France doit recruter davantage de forces de l'ordre.",
+   "theme": "Sécurité",
+   "valeur": 1,
+   "citation": "Créer une véritable politique de la sécurité de proximité en renforçant les polices municipales",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 17,
+   "question": "L'énergie nucléaire doit rester une composante importante du mix énergétique français.",
+   "theme": "Écologie",
+   "valeur": 1,
+   "citation": "Ce n’est pas nucléaire ou renouvelable. C’est nucléaire et renouvelable contre les énergies fossiles. Il faudra poursuivre le programme des six EPR2 mais prendre en compte l’ensemble des coûts et options avant de lancer les tranches suivantes.",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 18,
+   "question": "Les activités très polluantes doivent être beaucoup plus fortement taxées.",
+   "theme": "Écologie",
+   "valeur": 1,
+   "citation": "En fixant un prix au carbone en France, et autant que possible, dans le […]",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 21,
+   "question": "L'État doit construire massivement des logements sociaux pour répondre à la crise du logement.",
+   "theme": "Santé & Social",
+   "valeur": 1,
+   "citation": "Accélérer la production et la rénovation de logements sociaux en créant un statut de logement social coopératif",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 25,
+   "question": "Le recours au référendum doit être généralisé pour les grandes décisions politiques nationales.",
+   "theme": "Démocratie",
+   "valeur": 1,
+   "citation": "Organiser des référendums réguliers pour renouer le lien entre la nation et ses institutions représentatives",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 26,
+   "question": "Les institutions de la Ve République doivent être profondément réformées ou remplacées par une 6e République.",
+   "theme": "Démocratie",
+   "valeur": -1,
+   "citation": "des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 29,
+   "question": "Un changement social profond est nécessaire et urgent en France.",
+   "theme": "Valeurs",
+   "valeur": 1,
+   "citation": "Radical, parce que les échecs successifs des deux dernières décennies le montrent, toute solution aux problèmes du pays doit être systémique.",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 30,
+   "question": "La France doit augmenter significativement son budget de défense nationale.",
+   "theme": "International",
+   "valeur": 1,
+   "citation": "préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense, conditionné dans son déroulement dans le temps à l’évolution de la croissance",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 34,
+   "question": "Les agriculteurs français doivent être davantage protégés et soutenus financièrement par l'État.",
+   "theme": "Agriculture",
+   "valeur": 1,
+   "citation": "Co-construire avec les agriculteurs une stratégie nationale de transformation de l’agriculture française dotée d’1,5 milliard d’euros supplémentaires […]",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 35,
+   "question": "Les grandes plateformes numériques (Google, Amazon, Meta…) doivent être beaucoup plus strictement régulées.",
+   "theme": "Numérique",
+   "valeur": 2,
+   "citation": "Étendre les compétences de l’ARCOM jusqu’à la possibilité de suspension de diffusion des contenus de plateformes et consacrer la responsabilité en tant qu’éditeur des plateformes de réseaux sociaux pour les contenus publics",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 39,
+   "question": "Les industries énergétiques et les transports doivent être renationalisés.",
+   "theme": "Économie",
+   "valeur": 1,
+   "citation": "Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 44,
+   "question": "Les pesticides de synthèse doivent être interdits dans l'agriculture française d'ici 2030.",
+   "theme": "Écologie",
+   "valeur": -1,
+   "citation": "Réduire de moitié l’usage des phytosanitaires d’ici 2030",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 54,
+   "question": "La discrimination positive par quotas est un outil adapté pour corriger les inégalités structurelles.",
+   "theme": "Valeurs",
+   "valeur": 1,
+   "citation": "Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+   "date_source": "2026-11-20"
+  },
+  {
+   "question_id": 55,
+   "question": "La France doit rester dans le commandement intégré de l'Organisation du Traité de l'Atlantique Nord (OTAN).",
+   "theme": "International",
+   "valeur": -1,
+   "citation": "Le retour dans le commandement intégré de l’OTAN, le renoncement au vote de 2005 par le Traité de Lisbonne, l’abandon de notre politique d’équilibre",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+   "date_source": "2026-11-20"
+  }
+ ]
+}
