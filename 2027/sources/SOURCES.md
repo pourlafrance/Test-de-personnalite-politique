@@ -13,6 +13,10 @@ attribuée (de -2 à +2), la citation mot pour mot, l'adresse de la page et la d
    partielles ou non signées par le candidat écartées.
 4. Relecture indépendante : un relecteur sans a priori juge, à partir de la seule question et de la citation, si la
    valeur est soutenue, à recalibrer ou non soutenue.
-5. Seuil d'intégration : candidature publiquement déclarée et au moins 15 positions documentées sur 62.
+5. Programmes et pages modifiés : priorité aux programmes officiels publiés. Si la page citée a été modifiée depuis et
+   ne contient plus la citation, le lien pointe vers une capture archivée (Wayback Machine) qui la contient mot pour mot.
+   Les comptes rendus rédigés à la troisième personne par un parti ou un média ne sont pas retenus, sauf citation
+   directe du candidat entre guillemets.
+6. Seuil d'intégration : candidature publiquement déclarée et au moins 15 positions documentées sur 62.
 
 Les positions rejetées à l'une de ces étapes ne sont pas publiées ici : elles n'entrent pas dans le calcul.

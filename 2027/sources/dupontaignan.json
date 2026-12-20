@@ -1,7 +1,7 @@
 {
  "candidat": "Nicolas Dupont-Aignan",
  "parti": "Debout la France",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré à l'élection présidentielle de 2027. Le site de campagne dupontaignan.fr (consulté le 25/09/2026) est titré « Candidat à l'élection présidentielle 2027 » et propose don et parrainages. Lors de la « Fête de la Liberté » à Yerres le 19/09/2026, il a présenté son projet et signé son discours « Candidat à l'élection Présidentielle » ; CNews titre le même jour qu'il « officialise sa candidature lors de son discours de rentrée ». Une annonce antérieure figure sur le site de Debout la France (page datée 25/09/2025, texte mentionnant un meeting « ce samedi 8 mars »). Le premier tour est cité par lui au 18 avril 2027. Parrainages (500 requis) : page de collecte ouverte, nombre obtenu non publié dans les sources consultées.",
   "sources": [
@@ -12,7 +12,7 @@
    "https://www.cnews.fr/france/2026-09-19/presidentielle-2027-nicolas-dupont-aignan-officialise-sa-candidature-lors-de-son"
   ]
  },
- "positions_documentees": 38,
+ "positions_documentees": 39,
  "positions_total": 62,
  "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
@@ -31,18 +31,18 @@
    "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "poursuivre la baisse des impôts de production (qui demeurent les 2èmes plus élevés d’Europe et qui découragent nos entrepreneurs)",
-   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
-   "date_source": "2024-02-05"
+   "citation": "Baisser les impôts de production (3,2 % du PIB, soit près du double de la médiane des pays européens et du quadruple de l’Allemagne, ce qui décourage nos entrepreneurs).",
+   "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+   "date_source": "2026-12-14"
   },
   {
    "question_id": 6,
    "question": "La France doit protéger ses industries stratégiques de la concurrence internationale.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "Une bonne défense avec un protectionnisme sélectif, temporaire, réactif. En un mot « intelligent »",
-   "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
-   "date_source": "2026-09-19"
+   "citation": "Déployer un protectionnisme intelligent et renégocier tous les accords de libre-échange à l’occasion de la sortie de l’UE.",
+   "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+   "date_source": "2026-12-14"
   },
   {
    "question_id": 7,
@@ -50,7 +50,7 @@
    "theme": "Économie",
    "valeur": 0,
    "citation": "Modèle macro-économique et social qui soutient l’économie de marché et la libre-entreprise mais dans le cadre strict de l’intérêt supérieur de la nation",
-   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+   "url": "https://web.archive.org/web/20250522133316/https://www.debout-la-france.fr/projet/economie-travail/",
    "date_source": "2024-02-05"
   },
   {
@@ -87,7 +87,7 @@
    "valeur": 2,
    "citation": "10 000 policiers et gendarmes supplémentaires nets en 5 ans.",
    "url": "https://www.debout-la-france.fr/projet/securite/",
-   "date_source": "2026-02-16"
+   "date_source": "2026-12-04"
   },
   {
    "question_id": 14,
@@ -140,7 +140,7 @@
    "theme": "Santé & Social",
    "valeur": 2,
    "citation": "Imposer pour toute personne au RSA en état de travailler une journée de mission d’intérêt général par semaine pour la collectivité (région, municipalité…)",
-   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+   "url": "https://web.archive.org/web/20250522133316/https://www.debout-la-france.fr/projet/economie-travail/",
    "date_source": "2024-02-05"
   },
   {
@@ -194,7 +194,7 @@
    "theme": "International",
    "valeur": 2,
    "citation": "Cette politique s’est notamment traduite par la disparition de 2 millions d’emplois industriels dans l’Hexagone",
-   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+   "url": "https://web.archive.org/web/20250522133316/https://www.debout-la-france.fr/projet/economie-travail/",
    "date_source": "2024-02-05"
   },
   {
@@ -202,9 +202,9 @@
    "question": "L'école doit davantage valoriser la discipline, l'effort et l'autorité des enseignants.",
    "theme": "Éducation",
    "valeur": 2,
-   "citation": "C’est en imposant une vraie rigueur, dans la discipline comme dans la transmission des savoirs, que nous parviendrons rendre à chacun toutes ses chances.",
+   "citation": "LE RÉTABLISSEMENT DE L’AUTORITÉ La sanctuarisation des établissements et tolérance zéro",
    "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
-   "date_source": "2024-02-05"
+   "date_source": "2026-10-12"
   },
   {
    "question_id": 34,
@@ -221,7 +221,7 @@
    "theme": "Numérique",
    "valeur": -2,
    "citation": "Supprimer le « Digital Service Act » et l’ensemble des mesures liberticides imposées par la Commission européenne (réseaux sociaux, presse, lanceurs d’alerte).",
-   "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+   "url": "https://web.archive.org/web/20250519042549/https://www.debout-la-france.fr/projet/affaires-europeennes/",
    "date_source": "2026-09-21"
   },
   {
@@ -230,7 +230,7 @@
    "theme": "Économie",
    "valeur": -2,
    "citation": "A l’opposé du revenu universel sans contrepartie, le contrat de travail universel proposera une activité d’intérêt général à mi-temps",
-   "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+   "url": "https://web.archive.org/web/20250522133316/https://www.debout-la-france.fr/projet/economie-travail/",
    "date_source": "2024-02-05"
   },
   {
@@ -275,7 +275,7 @@
    "theme": "Écologie",
    "valeur": -2,
    "citation": "Supprimer l’interdiction des véhicules thermiques à horizon 2035 imposée par l’UE.",
-   "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+   "url": "https://web.archive.org/web/20260209213315/https://www.debout-la-france.fr/projet/transport-automobilistes/",
    "date_source": "2026-02-16"
   },
   {
@@ -336,10 +336,10 @@
    "question_id": 57,
    "question": "L'uniforme scolaire doit être rendu obligatoire dans les établissements publics français.",
    "theme": "Éducation",
-   "valeur": 0,
-   "citation": "Donner la possibilité à un établissement, en accord avec l’institution scolaire, de décider du port de l’uniforme dans le primaire et au collège.",
+   "valeur": 2,
+   "citation": "Uniforme obligatoire, niveau de langage minimum et vouvoiement.",
    "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
-   "date_source": "2024-02-05"
+   "date_source": "2026-10-12"
   },
   {
    "question_id": 58,
@@ -358,6 +358,21 @@
    "citation": "Nous voulons soutenir les exploitations en simplifiant les normes, en favorisant les circuits courts",
    "url": "https://www.debout-la-france.fr/projet/agriculture/",
    "date_source": "2026-02-16"
+  },
+  {
+   "question_id": 60,
+   "question": "Les déserts médicaux doivent être combattus par une obligation d'installation des médecins dans les zones sous-dotées.",
+   "theme": "Santé & Social",
+   "valeur": 1,
+   "citation": "Organiser progressivement une participation des nouveaux médecins à l’effort national dans les territoires les moins bien dotés, selon des modalités concertées, proportionnées et clairement définies.",
+   "url": "https://www.debout-la-france.fr/projet/sante/",
+   "date_source": "2026-12-18"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-12-18",
+  "url": "https://www.debout-la-france.fr/notre-projet/",
+  "description": "Projet par themes (34 pages) ; volet economique (economie-travail, produire-en-france) mis a jour les 14-15/12/2026 avec tableau chiffre. Pages instruction-publique (12/10), securite (04/12), justice (15/12), sante (18/12) a jour. Plusieurs citations 2024 des positions 5, 7, 20, 33, 37, 57 ne figurent plus sur les pages actuelles."
+ }
 }

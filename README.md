@@ -10,7 +10,7 @@ Ce dépôt regroupe les éditions du test pour chaque élection présidentielle 
 
 | Édition | Statut | Candidats | Questions |
 |---------|--------|-----------|-----------|
-| [2027](./2027/) | 🚧 Simulation — en préparation | 13 déclarés | 62 |
+| [2027](./2027/) | 🚧 En attente de la déclaration de tous les candidats | 14 déclarés | 62 |
 | [2022](./2022/) | ✅ Disponible | 12 | 62 |
 | [2017](./2017/) | ✅ Disponible | 11 | 62 |
 
@@ -60,8 +60,8 @@ test-personnalite-politique/
 │   └── index.html              ← Application autonome (11 candidats, 62 questions)
 │
 └── 2027/
-    ├── README.md               ← Présentation de l'édition 2027 (simulation)
-    └── index.html              ← Application autonome — positions provisoires
+    ├── README.md               ← Présentation de l'édition 2027
+    └── index.html              ← Application autonome, en attente de tous les candidats
 ```
 
 Chaque édition est **une application HTML/CSS/JS autonome** : aucune dépendance, aucun serveur, aucune installation. On ouvre `index.html` directement dans un navigateur.

@@ -1,7 +1,7 @@
 {
  "candidat": "Florian Philippot",
  "parti": "Les Patriotes",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré : Florian Philippot, président des Patriotes, a annoncé sa candidature à l'élection présidentielle de 2027 le 9 mai 2026 sur France 2 (franceinfo, 2026-05-09). Il déclare viser les 500 parrainages d'élus (il n'en avait obtenu qu'un en 2022) et précise qu'il se rangerait derrière Philippe de Villiers si celui-ci incarnait une candidature souverainiste plus rassembleuse. Sur le site des Patriotes, un texte daté du 2026-09-20 indique : « Il faut continuer de préparer, à l'évidence, l'élection présidentielle. » Aucune source lue à la date de recherche n'indique de retrait ni l'obtention des 500 parrainages.",
   "sources": [
@@ -9,7 +9,7 @@
    "https://les-patriotes.fr/elections-legislatives-creons-le-bloc-souverainiste/"
   ]
  },
- "positions_documentees": 17,
+ "positions_documentees": 20,
  "positions_total": 62,
  "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
@@ -49,6 +49,15 @@
    "citation": "Développer une planification économique souveraine et cohérente",
    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
    "date_source": "2026-09-03"
+  },
+  {
+   "question_id": 8,
+   "question": "Les flux migratoires vers la France doivent être fortement réduits.",
+   "theme": "Immigration",
+   "valeur": 2,
+   "citation": "L’objectif est de mettre un terme à la politique d’immigration massive en revenant à des flux extrêmement limités et en reconduisant aux frontières ceux qui n’ont rien à faire en France.",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "date_source": "2026-09-24"
   },
   {
    "question_id": 11,
@@ -114,6 +123,15 @@
    "date_source": "2026-09-03"
   },
   {
+   "question_id": 33,
+   "question": "L'école doit davantage valoriser la discipline, l'effort et l'autorité des enseignants.",
+   "theme": "Éducation",
+   "valeur": 2,
+   "citation": "Refonder l’autorité des professeurs et redonner du sens à la vocation enseignante.",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "date_source": "2026-09-24"
+  },
+  {
    "question_id": 39,
    "question": "Les industries énergétiques et les transports doivent être renationalisés.",
    "theme": "Économie",
@@ -127,9 +145,9 @@
    "question": "Des peines minimales obligatoires doivent être rétablies pour les délits en récidive.",
    "theme": "Sécurité",
    "valeur": 2,
-   "citation": "il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction",
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-   "date_source": "2026-09-03"
+   "citation": "Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction.",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "date_source": "2026-09-24"
   },
   {
    "question_id": 43,
@@ -159,6 +177,15 @@
    "date_source": "2025-06-03"
   },
   {
+   "question_id": 55,
+   "question": "La France doit rester dans le commandement intégré de l'Organisation du Traité de l'Atlantique Nord (OTAN).",
+   "theme": "International",
+   "valeur": -2,
+   "citation": "La France doit retrouver sa souveraineté nationale en quittant toutes les instances supranationales : UE, Euro, Schengen, CEDH, OTAN, OMS.",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "date_source": "2026-09-24"
+  },
+  {
    "question_id": 59,
    "question": "Les normes environnementales imposées aux agriculteurs français doivent être allégées pour rester compétitifs.",
    "theme": "Agriculture",
@@ -167,5 +194,11 @@
    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
    "date_source": "2026-09-03"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-09-24",
+  "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+  "description": "Livret d'orientations edition 2026-2027 (PDF cree le 2026-09-03, v2 modifiee le 2026-09-24 selon les metadonnees). Toutes les positions existantes issues de ce livret y figurent toujours (texte identique dans la v1 et la v2). Rien de plus recent trouve."
+ }
 }

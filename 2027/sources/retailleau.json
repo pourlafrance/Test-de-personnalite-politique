@@ -1,7 +1,7 @@
 {
  "candidat": "Bruno Retailleau",
  "parti": "Les Républicains",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré et candidat officiel des Républicains. Il annonce sa candidature à l'élection présidentielle le 12 février 2026 (vidéo/déclaration sur republicains.fr). Le communiqué de LR du 20 avril 2026 indique que les adhérents, consultés les 18 et 19 avril (participation 60,01 %), ont retenu à 73,8 % la désignation de Bruno Retailleau comme candidat, contre 12,2 % (primaire fermée) et 14 % (primaire ouverte aux sympathisants). Le 31 mai 2026 (JDD), il déclare « Ma candidature ira jusqu'au bout » et dément tout projet de retrait ; le 1er juillet 2026 il juge qu'une primaire « n'est plus possible » ; le 2 septembre 2026 (Figaro) il répond n'avoir « pas d'opposition de principe » à une primaire mais ne pas vouloir perdre son temps sur ce sujet, et se dit certain de pouvoir gagner. Le 8 septembre 2026, un communiqué annonce la constitution de son équipe de porte-paroles « tout au long de la campagne ». Dernière source consultée : 8 septembre 2026 ; aucune source postérieure sur un retrait n'a été trouvée.",
   "sources": [
@@ -13,7 +13,7 @@
    "https://republicains.fr/wp-content/uploads/2026/09/CP_BR_PP_809.pdf"
   ]
  },
- "positions_documentees": 34,
+ "positions_documentees": 37,
  "positions_total": 62,
  "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
@@ -23,18 +23,27 @@
    "question": "L'État doit augmenter les dépenses publiques pour améliorer les services publics, quitte à creuser davantage la dette.",
    "theme": "Économie",
    "valeur": -2,
-   "citation": "L’Etat n’est pas pauvre parce qu’il taxe trop peu – il est pauvre parce qu’il dépense trop.",
-   "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
-   "date_source": "2026-08-26"
+   "citation": "Sur 197 Md€ d'économies en 2032, 146 Md€ vont à la réduction du déficit",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+   "date_source": "2026-11-12"
   },
   {
    "question_id": 5,
    "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation »",
-   "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
-   "date_source": "2026-02-18"
+   "citation": "Engager plus de 25 milliards d'euros d'allègements sur le coût du travail",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par",
+   "date_source": "2026-09-11"
+  },
+  {
+   "question_id": 6,
+   "question": "La France doit protéger ses industries stratégiques de la concurrence internationale.",
+   "theme": "Économie",
+   "valeur": 1,
+   "citation": "Porter au niveau européen l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux.",
+   "url": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la",
+   "date_source": "2026-09-24"
   },
   {
    "question_id": 7,
@@ -59,9 +68,9 @@
    "question": "Le droit du sol doit être supprimé ou fortement restreint.",
    "theme": "Immigration",
    "valeur": 2,
-   "citation": "abolir le droit du sol et revenir à l’assimilation pour qu’il n’y ait plus de naturalisations automatiques.",
-   "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
-   "date_source": "2026-09-02"
+   "citation": "Supprimer le droit du sol sous toutes ses formes, préserver le droit du sang",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+   "date_source": "2026-11-30"
   },
   {
    "question_id": 11,
@@ -77,9 +86,9 @@
    "question": "La France doit récupérer des compétences souveraines vis-à-vis de l'Union européenne.",
    "theme": "Europe",
    "valeur": 1,
-   "citation": "je veux créer un bouclier constitutionnel afin de protéger nos lois contre les interprétations abusives des juridictions européennes et internationales.",
-   "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
-   "date_source": "2026-09-02"
+   "citation": "Introduire dans la Constitution une clause de sauvegarde nationale .",
+   "url": "https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde",
+   "date_source": "2026-09-22"
   },
   {
    "question_id": 16,
@@ -95,9 +104,9 @@
    "question": "L'énergie nucléaire doit rester une composante importante du mix énergétique français.",
    "theme": "Écologie",
    "valeur": 2,
-   "citation": "S’adapter, c’est lutter contre le réchauffement avec l’énergie la plus souveraine, abondante, pilotable et décarbonée : le nucléaire.",
-   "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
-   "date_source": "2026-08-09"
+   "citation": "confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat.",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus",
+   "date_source": "2026-09-22"
   },
   {
    "question_id": 18,
@@ -131,27 +140,27 @@
    "question": "Les signes religieux ostensibles doivent être davantage limités dans l'espace public.",
    "theme": "Société",
    "valeur": 1,
-   "citation": "La neutralité de la loi de 2004 sera étendue aux accompagnateurs des sorties scolaires, et le port de l’uniforme encouragé",
-   "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
-   "date_source": "2026-08-31"
+   "citation": "Cette définition constitutionnelle permettra d'étendre par la loi la neutralité du service public aux usagers",
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+   "date_source": "2026-09-22"
   },
   {
    "question_id": 24,
    "question": "Les traditions culturelles établies méritent d'être préservées face aux changements sociaux rapides.",
    "theme": "Société",
-   "valeur": 2,
-   "citation": "Cette charte reconnaîtra les racines judéo-chrétiennes de la France. Un peuple qui oublie d’où il vient est un peuple qui s’efface.",
-   "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
-   "date_source": "2026-09-02"
+   "valeur": 1,
+   "citation": "sécuriser la possibilité d'organiser des événements festifs s'inscrivant dans la tradition judéo-chrétienne de la France.",
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+   "date_source": "2026-09-22"
   },
   {
    "question_id": 25,
    "question": "Le recours au référendum doit être généralisé pour les grandes décisions politiques nationales.",
    "theme": "Démocratie",
    "valeur": 2,
-   "citation": "le peuple français doit pouvoir décider, par référendum, de toute question législative.",
-   "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
-   "date_source": "2026-09-02"
+   "citation": "Ouvrir le référendum législatif à tout sujet, sans exception.",
+   "url": "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et",
+   "date_source": "2026-09-22"
   },
   {
    "question_id": 26,
@@ -194,9 +203,9 @@
    "question": "L'enseignement privé doit recevoir moins de financement public que l'enseignement public.",
    "theme": "Éducation",
    "valeur": -2,
-   "citation": "la liberté de choisir rendue aux familles, la règle des 80-20 supprimée.",
-   "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
-   "date_source": "2026-08-31"
+   "citation": "Supprimer la carte scolaire et mettre fin à la règle non écrite du 80-20 , qui bride depuis quarante ans un enseignement de plus en plus demandé.",
+   "url": "https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et",
+   "date_source": "2026-12-15"
   },
   {
    "question_id": 33,
@@ -212,9 +221,18 @@
    "question": "Les agriculteurs français doivent être davantage protégés et soutenus financièrement par l'État.",
    "theme": "Agriculture",
    "valeur": 1,
-   "citation": "Refonder la PAC comme outil de souveraineté et de sécurisation du revenu agricole",
-   "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
-   "date_source": "2026-03-03"
+   "citation": "Relever le seuil de dégressivité de 52 à 100 hectares et porter le forfait petit agriculteur de 1 250 à 3 000 euros .",
+   "url": "https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans",
+   "date_source": "2026-09-12"
+  },
+  {
+   "question_id": 35,
+   "question": "Les grandes plateformes numériques (Google, Amazon, Meta…) doivent être beaucoup plus strictement régulées.",
+   "theme": "Numérique",
+   "valeur": 1,
+   "citation": "Extension de la convention judiciaire d'intérêt public (CJIP) aux plateformes numériques, avec amende pouvant aller jusqu'à 30% du chiffre d'affaires",
+   "url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+   "date_source": "2026-12-15"
   },
   {
    "question_id": 38,
@@ -230,9 +248,18 @@
    "question": "Les personnes sans-papiers résidant depuis plusieurs années en France doivent pouvoir être régularisées.",
    "theme": "Immigration",
    "valeur": -2,
-   "citation": "l’idée de régulariser des clandestins qui ont fraudé nos lois est une capitulation.",
-   "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
-   "date_source": "2026-05-31"
+   "citation": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension",
+   "url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+   "date_source": "2026-11-30"
+  },
+  {
+   "question_id": 41,
+   "question": "La politique d'asile doit être durcie avec des délais d'instruction raccourcis.",
+   "theme": "Immigration",
+   "valeur": 2,
+   "citation": "Accélérer les procédures d'asile, limiter les réexamens payants",
+   "url": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les",
+   "date_source": "2026-11-30"
   },
   {
    "question_id": 42,
@@ -266,9 +293,9 @@
    "question": "L'encadrement des loyers doit être généralisé dans toutes les grandes villes françaises.",
    "theme": "Santé & Social",
    "valeur": -2,
-   "citation": "Nous supprimerons l’encadrement des loyers, lèverons les interdictions de louer liées au DPE",
-   "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
-   "date_source": "2026-05-28"
+   "citation": "Supprimer les dispositifs d'encadrement des loyers issus de la loi ELAN",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers",
+   "date_source": "2026-09-12"
   },
   {
    "question_id": 51,
@@ -324,5 +351,11 @@
    "url": "https://www.senat.fr/scrutin-public/2023/scr2023-136.html",
    "date_source": "2024-02-28"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-12-15",
+  "url": "https://www.avecretailleau.fr/projet",
+  "description": "Projet en ligne, 150 mesures sur 14 thèmes (mises à jour du 11/09 au 15/12/2026) ; thèmes Justice, Sécurité, Culture, Santé, Tourisme, Écologie encore « À venir ». FAQ de 60 questions non datée (non utilisée comme source)."
+ }
 }

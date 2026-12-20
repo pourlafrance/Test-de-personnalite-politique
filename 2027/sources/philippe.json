@@ -1,7 +1,7 @@
 {
  "candidat": "Édouard Philippe",
  "parti": "Horizons",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré à l'élection présidentielle de 2027. Candidature annoncée dans un entretien au Point le 3 septembre 2024 (rapportée par franceinfo le 2024-09-04) ; lancement officiel de la campagne lors d'un grand meeting à l'Adidas Arena (Paris) le 5 juillet 2026 ; comité de campagne annoncé le 8 septembre 2026, avec départ de la présidence exécutive d'Horizons à compter du 1er octobre 2026 (remplacé par Christophe Béchu) pour rassembler la droite et le centre. Maire du Havre.",
   "sources": [
@@ -10,64 +10,82 @@
    "https://www.edouardphilippe.fr/actualites/le-comite-de-campagne-est-lance"
   ]
  },
- "positions_documentees": 19,
+ "positions_documentees": 30,
  "positions_total": 62,
- "programme_officiel_publie": false,
+ "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
  "positions": [
   {
    "question_id": 1,
    "question": "L'État doit augmenter les dépenses publiques pour améliorer les services publics, quitte à creuser davantage la dette.",
    "theme": "Économie",
-   "valeur": -2,
-   "citation": "en baissant la dépense plutôt qu'en augmentant les impôts. Et en travaillant plus.",
-   "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
-   "date_source": "2026-07-05"
+   "valeur": -1,
+   "citation": "Il veut dépenser mieux, plutôt que d’alourdir les prélèvements sur les Français et réduire leur pouvoir d’achat.",
+   "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 5,
    "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "50 Md€ de baisses d'impôts de production contre 50 Md€ d'aides publiques improductives en moins",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
-   "date_source": "2026"
+   "citation": "Oui. Édouard Philippe propose de baisser de 50 milliards d’euros les impôts de production, en supprimant autant d’aides publiques improductives.",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 6,
    "question": "La France doit protéger ses industries stratégiques de la concurrence internationale.",
    "theme": "Économie",
    "valeur": 2,
-   "citation": "Protéger le marché européen face à la concurrence déloyale chinoise, en imposant transferts de technologie, quotas de production et joint-ventures dans les secteurs stratégiques",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
-   "date_source": "2026"
+   "citation": "Dans les secteurs stratégiques, il propose d’imposer des transferts de technologie, des quotas de production et des coentreprises.",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 7,
    "question": "L'État est trop présent dans la vie économique et doit laisser davantage de place à l'initiative privée.",
    "theme": "Économie",
    "valeur": 1,
-   "citation": "les pouvoirs publics doivent se concentrer sur ce qu'ils peuvent faire, et laisser les Français libres d'inventer la vie qui va avec.",
-   "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
-   "date_source": "2026-07-05"
+   "citation": "Édouard Philippe veut libérer nos entreprises du poids des impôts et de la bureaucratie.",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 8,
    "question": "Les flux migratoires vers la France doivent être fortement réduits.",
    "theme": "Immigration",
-   "valeur": 1,
-   "citation": "Edouard Philippe mettra fin à l’immigration subie pour retrouver la maîtrise de notre destin migratoire",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-   "date_source": "2026"
+   "valeur": 2,
+   "citation": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 9,
+   "question": "Le droit du sol doit être supprimé ou fortement restreint.",
+   "theme": "Immigration",
+   "valeur": -1,
+   "citation": "Non. Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.",
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 11,
    "question": "Les peines de prison doivent être significativement alourdies pour les crimes graves.",
    "theme": "Sécurité",
    "valeur": 1,
-   "citation": "Mettre en place des peines planchers pour les infractions les plus graves",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-   "date_source": "2026"
+   "citation": "Oui. Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves",
+   "url": "https://www.edouardphilippe.fr/programme/justice",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 13,
+   "question": "La légalisation du cannabis à usage récréatif doit être envisagée.",
+   "theme": "Sécurité",
+   "valeur": -2,
+   "citation": "Non, ni dépénalisation ni légalisation.",
+   "url": "https://www.edouardphilippe.fr/programme/sante",
+   "date_source": "2026-11-30"
   },
   {
    "question_id": 14,
@@ -88,13 +106,22 @@
    "date_source": "2026-07-05"
   },
   {
+   "question_id": 16,
+   "question": "La transition écologique doit être une priorité absolue, même si elle implique des efforts économiques importants.",
+   "theme": "Écologie",
+   "valeur": -1,
+   "citation": "Il préfère investir dans le nucléaire, l’électrification, la rénovation et le fret plutôt que multiplier les contraintes. C’est l’innovation et non la norme qui sauvera la France des conséquences du réchauffement climatique.",
+   "url": "https://www.edouardphilippe.fr/programme/energie",
+   "date_source": "2026-11-18"
+  },
+  {
    "question_id": 17,
    "question": "L'énergie nucléaire doit rester une composante importante du mix énergétique français.",
    "theme": "Écologie",
    "valeur": 2,
-   "citation": "Assurer notre souveraineté énergétique en relançant le nucléaire , en développant les renouvelables et en électrifiant massivement nos usages.",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
-   "date_source": "2026"
+   "citation": "Oui. Édouard Philippe veut relancer le nucléaire, avec le lancement de 8 réacteurs EPR supplémentaires en plus des 6 déjà prévus.",
+   "url": "https://www.edouardphilippe.fr/programme/energie",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 18,
@@ -102,8 +129,17 @@
    "theme": "Écologie",
    "valeur": -1,
    "citation": "pas de nouvelle norme et de nouvel impôt sur le quinquennat.",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+   "url": "https://web.archive.org/web/20261002170615/https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
    "date_source": "2026"
+  },
+  {
+   "question_id": 21,
+   "question": "L'État doit construire massivement des logements sociaux pour répondre à la crise du logement.",
+   "theme": "Santé & Social",
+   "valeur": 1,
+   "citation": "Elles produiront massivement du logement social, du logement intermédiaire et des logements libres, avec des objectifs de production et des moyens associés fixés par contrat.",
+   "url": "https://www.edouardphilippe.fr/programme/logement",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 27,
@@ -127,10 +163,37 @@
    "question_id": 30,
    "question": "La France doit augmenter significativement son budget de défense nationale.",
    "theme": "International",
-   "valeur": 2,
-   "citation": "la France doit se réarmer et donner à ses armées la masse qui leur manque pour défendre notre souveraineté et dissuader nos adversaires.",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-   "date_source": "2026"
+   "valeur": 1,
+   "citation": "Une loi de massification de nos armées pour avoir plus de soldats, de réservistes, de munitions et de drones.",
+   "url": "https://www.edouardphilippe.fr/programme/defense",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 33,
+   "question": "L'école doit davantage valoriser la discipline, l'effort et l'autorité des enseignants.",
+   "theme": "Éducation",
+   "valeur": 1,
+   "citation": "Une règle simple : une limite franchie, une conséquence.",
+   "url": "https://www.edouardphilippe.fr/programme/ecole",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 34,
+   "question": "Les agriculteurs français doivent être davantage protégés et soutenus financièrement par l'État.",
+   "theme": "Agriculture",
+   "valeur": 1,
+   "citation": "un grand plan de transmission et de modernisation des exploitations, avec un « super Dutreil agricole » qui défiscalise les transmissions et aide les jeunes à s’installer",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 35,
+   "question": "Les grandes plateformes numériques (Google, Amazon, Meta…) doivent être beaucoup plus strictement régulées.",
+   "theme": "Numérique",
+   "valeur": 1,
+   "citation": "Il souhaite notamment renforcer la responsabilité pénale des plateformes face aux contenus pédopornographiques générés par l’IA et augmenter les amendes pour les plateformes qui ne modèrent pas correctement les contenus.",
+   "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 38,
@@ -142,22 +205,40 @@
    "date_source": "2026-07-05"
   },
   {
+   "question_id": 40,
+   "question": "Les personnes sans-papiers résidant depuis plusieurs années en France doivent pouvoir être régularisées.",
+   "theme": "Immigration",
+   "valeur": -1,
+   "citation": "Pas de régularisation massive.",
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "date_source": "2026-11-18"
+  },
+  {
    "question_id": 41,
    "question": "La politique d'asile doit être durcie avec des délais d'instruction raccourcis.",
    "theme": "Immigration",
-   "valeur": 2,
-   "citation": "Il reviendra au Parlement de voter tous les ans, une liste de pays sûrs qui permettra d'accélérer les procédures et de mettre un terme aux dérives.",
-   "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
-   "date_source": "2026-07-05"
+   "valeur": 1,
+   "citation": "Édouard Philippe veut mettre fin au dévoiement de l’asile. Le Parlement voterait chaque année la liste des pays considérés comme sûrs, et l’asile à vie serait supprimé.",
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 42,
    "question": "Des peines minimales obligatoires doivent être rétablies pour les délits en récidive.",
    "theme": "Sécurité",
-   "valeur": 1,
-   "citation": "Mettre en place des peines planchers pour les infractions les plus graves",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-   "date_source": "2026"
+   "valeur": 2,
+   "citation": "Le rétablissement des peines planchers.",
+   "url": "https://www.edouardphilippe.fr/programme/justice",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 49,
+   "question": "L'encadrement des loyers doit être généralisé dans toutes les grandes villes françaises.",
+   "theme": "Santé & Social",
+   "valeur": -1,
+   "citation": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers",
+   "url": "https://www.edouardphilippe.fr/programme/logement",
+   "date_source": "2026-11-20"
   },
   {
    "question_id": 54,
@@ -173,18 +254,42 @@
    "question": "L'uniforme scolaire doit être rendu obligatoire dans les établissements publics français.",
    "theme": "Éducation",
    "valeur": -1,
-   "citation": "Liberté d'imposer ou non s'ils le veulent, le port d'un uniforme",
-   "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
-   "date_source": "2026-07-05"
+   "citation": "Édouard Philippe veut laisser ce choix à chaque établissement.",
+   "url": "https://www.edouardphilippe.fr/programme/ecole",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 58,
+   "question": "Un service civique obligatoire d'un an doit être instauré pour tous les jeunes Français.",
+   "theme": "Éducation",
+   "valeur": 1,
+   "citation": "Oui. Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire.",
+   "url": "https://www.edouardphilippe.fr/programme/defense",
+   "date_source": "2026-11-18"
   },
   {
    "question_id": 59,
    "question": "Les normes environnementales imposées aux agriculteurs français doivent être allégées pour rester compétitifs.",
    "theme": "Agriculture",
    "valeur": 1,
-   "citation": "zéro surtransposition agricole",
-   "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
-   "date_source": "2026"
+   "citation": "Oui. Édouard Philippe veut zéro surtransposition agricole : aucune règle française ne viendra plus s’ajouter à celles de l’Union européenne.",
+   "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+   "date_source": "2026-11-18"
+  },
+  {
+   "question_id": 60,
+   "question": "Les déserts médicaux doivent être combattus par une obligation d'installation des médecins dans les zones sous-dotées.",
+   "theme": "Santé & Social",
+   "valeur": 1,
+   "citation": "En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère, comme dans d’autres professions de santé.",
+   "url": "https://www.edouardphilippe.fr/programme/sante",
+   "date_source": "2026-11-30"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-11-18",
+  "url": "https://www.edouardphilippe.fr/programme",
+  "description": "Programme élargi présenté le 18/11/2026 : 18 pages thématiques (sécurité, justice, immigration, défense, travail, entreprises, finances publiques, retraites, école, famille, santé, logement, énergie, adaptation climatique, IA...), page d'index 'Mise à jour le 30 novembre 2026', livret 'volume 1' téléchargeable (formulaire). Dates des pages : 2026-11-18 (logement 2026-11-20, santé 2026-11-30)."
+ }
 }

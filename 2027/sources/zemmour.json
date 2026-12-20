@@ -1,7 +1,7 @@
 {
  "candidat": "Éric Zemmour",
  "parti": "Reconquête",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré, candidature formelle attendue à l'automne. Le 17 septembre 2026 sur BFMTV, Éric Zemmour a déclaré : « Je suis candidat à la présidence de la République, je serai candidat à l'élection présidentielle », en précisant qu'il ne s'agit pas encore d'une déclaration de candidature officielle, attendue à l'automne, vraisemblablement en octobre (Public Sénat, 18/09/2026 ; franceinfo, 19/09/2026 : « acte de candidature » le 17 septembre, campagne officielle prévue cet automne). Il est le président du parti Reconquête ; il avait obtenu 7,07 % au premier tour de 2022.",
   "sources": [
@@ -9,11 +9,29 @@
    "https://www.franceinfo.fr/replay-radio/le-brief-politique/eric-zemmour-presque-candidat-a-l-election-presidentielle-de-2027-un-atout-pour-marine-le-pen_8178050.html"
   ]
  },
- "positions_documentees": 17,
+ "positions_documentees": 20,
  "positions_total": 62,
  "programme_officiel_publie": false,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
  "positions": [
+  {
+   "question_id": 1,
+   "question": "L'État doit augmenter les dépenses publiques pour améliorer les services publics, quitte à creuser davantage la dette.",
+   "theme": "Économie",
+   "valeur": -2,
+   "citation": "Dépenser moins pour taxer moins",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "date_source": "2026-12-20"
+  },
+  {
+   "question_id": 4,
+   "question": "Un Impôt sur la Fortune (ISF) doit être rétabli pour les très hauts patrimoines.",
+   "theme": "Économie",
+   "valeur": -2,
+   "citation": "la fin des droits de succession et de l’impôt sur la fortune",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "date_source": "2026-12-20"
+  },
   {
    "question_id": 5,
    "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
@@ -31,6 +49,15 @@
    "citation": "Protéger nos entreprises stratégiques en créant un comité dédié chargé de contrôler tous les investissements étrangers",
    "url": "https://web.archive.org/web/20241212134935/https://www.parti-reconquete.fr/programme",
    "date_source": "2024-12-12"
+  },
+  {
+   "question_id": 8,
+   "question": "Les flux migratoires vers la France doivent être fortement réduits.",
+   "theme": "Immigration",
+   "valeur": 2,
+   "citation": "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières.",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "date_source": "2026-12-20"
   },
   {
    "question_id": 9,
@@ -127,9 +154,9 @@
    "question": "Des peines minimales obligatoires doivent être rétablies pour les délits en récidive.",
    "theme": "Sécurité",
    "valeur": 2,
-   "citation": "Obliger les juges à sanctionner tous les délinquants et criminels en introduisant des peines planchers pour tous les crimes et délits",
-   "url": "https://web.archive.org/web/20241212134935/https://www.parti-reconquete.fr/programme",
-   "date_source": "2024-12-12"
+   "citation": "Peines plancher et loi anti-casseurs.",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "date_source": "2026-12-20"
   },
   {
    "question_id": 44,

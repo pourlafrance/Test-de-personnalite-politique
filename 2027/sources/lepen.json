@@ -1,7 +1,7 @@
 {
  "candidat": "Marine Le Pen",
  "parti": "Rassemblement national",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Marine Le Pen est candidate déclarée à l'élection présidentielle de 2027 : le 7 juillet 2026, sur le plateau du 20 heures de TF1, elle a déclaré « Ce soir, je suis candidate à l'élection présidentielle et je ne changerai pas d'avis » (franceinfo, Public Sénat). Le même jour, la cour d'appel de Paris (affaire des assistants parlementaires européens du FN) l'a condamnée à 3 ans d'emprisonnement dont 2 avec sursis, 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, soit 15 mois ferme. Selon Le Club des Juristes, en raison de l'exécution provisoire ordonnée en première instance et effective depuis le 31 mars 2025, ces 15 mois sont intégralement écoulés : elle peut se présenter. Elle a annoncé un pourvoi en cassation, qu'elle présente comme suspendant la peine de prison (donc le bracelet électronique) : « Je ferai donc campagne, sans bracelet électronique » ; Public Sénat précise qu'en cas de rejet du pourvoi, un juge d'application des peines pourrait encore statuer sur la peine de prison. Elle a lancé sa campagne avec un discours de rentrée à Hénin-Beaumont le 13 septembre 2026 (LCP, TF1 Info du 16 septembre 2026) et indique que Jordan Bardella serait son Premier ministre. Le programme présidentiel 2027 complet n'est pas encore publié : elle a annoncé le 16 septembre 2026 détailler « début octobre » sa trajectoire budgétaire et son contre-budget (TF1 Info).",
   "sources": [
@@ -12,7 +12,7 @@
    "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751"
   ]
  },
- "positions_documentees": 19,
+ "positions_documentees": 20,
  "positions_total": 62,
  "programme_officiel_publie": false,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
@@ -22,9 +22,9 @@
    "question": "L'État doit augmenter les dépenses publiques pour améliorer les services publics, quitte à creuser davantage la dette.",
    "theme": "Économie",
    "valeur": -2,
-   "citation": "apportera la preuve que l'on peut faire ces 125 milliards d'économies",
-   "url": "https://www.tf1info.fr/politique/direct-video-objectif-2027-marine-le-pen-candidate-du-rassemblement-national-invitee-de-lci-suivez-l-emission-live-streaming-mercredi-16-septembre-2026-2464561.html",
-   "date_source": "2026-09-16"
+   "citation": "Marine Le Pen promet également de « diviser par deux le déficit hérité d’Emmanuel Macron » d’ici à la fin du quinquennat.",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+   "date_source": "2026-11-17"
   },
   {
    "question_id": 4,
@@ -79,6 +79,15 @@
    "citation": "Sortir des règles européennes de fixation des prix de l'énergie qui affaiblissent notre compétitivité",
    "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
    "date_source": "2024-06-25"
+  },
+  {
+   "question_id": 15,
+   "question": "L'Union européenne est globalement bénéfique pour la France.",
+   "theme": "Europe",
+   "valeur": -1,
+   "citation": "\"Il n'y a pas de raison majeure que l'on lui accorde plus de 5 milliards de contribution nette, cette contribution s'est envolée dans les dernières années sans que l'UE n'apporte beaucoup à notre économie si ce n'est une masse considérable de normes de contraintes, d'empêchements et de règles diverses et variées\"",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+   "date_source": "2026-08-27"
   },
   {
    "question_id": 16,

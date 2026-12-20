@@ -1,7 +1,7 @@
 {
  "candidat": "Gabriel Attal",
  "parti": "Renaissance",
- "date_recherche": "2026-09-25",
+ "date_recherche": "2026-12-20",
  "statut_candidature": {
   "texte": "Candidat déclaré à l'élection présidentielle de 2027 : annonce officielle le 22 mai 2026 à Mur-de-Barrez (Aveyron) (« j'ai décidé d'être candidat à la présidence de la République », franceinfo, 2026-05-22). Site de campagne actif (attalpresident.fr) : meeting régional annoncé à Lyon le 10 octobre 2026, équipe de campagne présentée, participation au débat de la REF le 27 août 2026 et à des émissions en septembre 2026 en tant que candidat.",
   "sources": [
@@ -10,9 +10,9 @@
    "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027"
   ]
  },
- "positions_documentees": 17,
+ "positions_documentees": 21,
  "positions_total": 62,
- "programme_officiel_publie": false,
+ "programme_officiel_publie": true,
  "regles": "Voir SOURCES.md. Une position n'est retenue que si sa citation figure mot pour mot dans la page citée, date de 2024 ou après, ne repose pas sur une déduction, et a été confirmée par une relecture indépendante.",
  "positions": [
   {
@@ -20,18 +20,18 @@
    "question": "Un Impôt sur la Fortune (ISF) doit être rétabli pour les très hauts patrimoines.",
    "theme": "Économie",
    "valeur": -2,
-   "citation": "Gabriel Attal a revendiqué les choix économiques engagés depuis 2017 : baisse du taux d’impôt sur les sociétés de 33 % à 25 %, flat tax et suppression de l’ISF",
-   "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+   "citation": "la flat tax et la suppression de l'ISF, qui ont restauré l'attractivité du pays.",
+   "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
    "date_source": "2026-08-27"
   },
   {
    "question_id": 5,
    "question": "Il faut réduire les prélèvements obligatoires pesant sur les entreprises pour favoriser la compétitivité.",
    "theme": "Économie",
-   "valeur": 1,
-   "citation": "Il souhaite parallèlement mener enfin à terme la suppression de la CVAE",
-   "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
-   "date_source": "2026-08-27"
+   "valeur": 2,
+   "citation": "Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution et poursuivre la baisse des impôts de production.",
+   "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+   "date_source": "2026-07-03"
   },
   {
    "question_id": 6,
@@ -39,7 +39,7 @@
    "theme": "Économie",
    "valeur": 2,
    "citation": "Se protéger , c'est accepter de mettre en place des barrières commerciales claires : des taxes à l'importation ciblées sur les produits chinois vendus à perte",
-   "url": "https://attalpresident.fr/programme/frontieres",
+   "url": "https://web.archive.org/web/20261117010848/https://attalpresident.fr/programme/frontieres",
    "date_source": "2026-09-25"
   },
   {
@@ -48,8 +48,17 @@
    "theme": "Immigration",
    "valeur": 1,
    "citation": "Notre ligne est claire, ce que nous voulons, c’est accueillir moins pour accueillir mieux , privilégier l’immigration de travail",
-   "url": "https://attalpresident.fr/programme/frontieres",
+   "url": "https://web.archive.org/web/20261117010848/https://attalpresident.fr/programme/frontieres",
    "date_source": "2026-09-25"
+  },
+  {
+   "question_id": 11,
+   "question": "Les peines de prison doivent être significativement alourdies pour les crimes graves.",
+   "theme": "Sécurité",
+   "valeur": 1,
+   "citation": "Les peines encourues pour les viols en série doivent être alourdies",
+   "url": "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs",
+   "date_source": "2026-06-12"
   },
   {
    "question_id": 14,
@@ -74,9 +83,9 @@
    "question": "La transition écologique doit être une priorité absolue, même si elle implique des efforts économiques importants.",
    "theme": "Écologie",
    "valeur": 1,
-   "citation": "nous devons tripler notre rythme annuel de réduction des émissions entre maintenant et 2030 : passer de 1,8 % à 5 % par an.",
-   "url": "https://attalpresident.fr/programme/dette-ecologique",
-   "date_source": "2026-09-25"
+   "citation": "Le cap est chiffré et s’inscrit dans un calendrier : réduire de moitié les émissions de gaz à effet de serre en dix ans.",
+   "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+   "date_source": "2026-05-30"
   },
   {
    "question_id": 17,
@@ -127,37 +136,64 @@
    "question_id": 30,
    "question": "La France doit augmenter significativement son budget de défense nationale.",
    "theme": "International",
-   "valeur": 1,
-   "citation": "nous devons continuer à augmenter les moyens de notre défense et surtout, surtout, la préparer aux guerres de demain.",
-   "url": "https://attalpresident.fr/programme/frontieres",
-   "date_source": "2026-09-25"
+   "valeur": 2,
+   "citation": "Gabriel Attal veut porter l'effort de défense à 3 % de la richesse nationale d'ici 2032, puis à 3,5 % en 2035.",
+   "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+   "date_source": "2026-12-02"
   },
   {
    "question_id": 33,
    "question": "L'école doit davantage valoriser la discipline, l'effort et l'autorité des enseignants.",
    "theme": "Éducation",
-   "valeur": 1,
-   "citation": "une école où l’autorité du professeur est respectée, où les valeurs de la République sont la règle jamais discutée.",
-   "url": "https://attalpresident.fr/programme/education",
-   "date_source": "2026-09-25"
+   "valeur": 2,
+   "citation": "Il faut, dès le plus jeune âge, remettre le respect des règles, l'autorité au milieu du village",
+   "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire",
+   "date_source": "2026-06-01"
   },
   {
    "question_id": 34,
    "question": "Les agriculteurs français doivent être davantage protégés et soutenus financièrement par l'État.",
    "theme": "Agriculture",
-   "valeur": 1,
-   "citation": "Je me battrai sans cesse pour assurer la relève dans nos exploitations, permettre à tous nos agriculteurs de vivre dignement, nous défendre contre la concurrence déloyale",
-   "url": "https://attalpresident.fr/actualites/metz-magny-gabriel-attal-veut-preparer-l-avenir-de-l-agriculture-francaise",
-   "date_source": "2026-09-11"
+   "valeur": 2,
+   "citation": "Il propose des prix planchers indexés sur les coûts de production dans les filières structurantes du lait, de la viande et des céréales.",
+   "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+   "date_source": "2026-06-04"
   },
   {
    "question_id": 36,
    "question": "La flat tax (Prélèvement Forfaitaire Unique) sur les revenus du capital doit être supprimée au profit d'une imposition progressive.",
    "theme": "Économie",
    "valeur": -2,
-   "citation": "Gabriel Attal a revendiqué les choix économiques engagés depuis 2017 : baisse du taux d’impôt sur les sociétés de 33 % à 25 %, flat tax et suppression de l’ISF",
-   "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+   "citation": "la flat tax et la suppression de l'ISF, qui ont restauré l'attractivité du pays.",
+   "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
    "date_source": "2026-08-27"
+  },
+  {
+   "question_id": 38,
+   "question": "La semaine de travail doit être réduite à 32 heures sans perte de salaire.",
+   "theme": "Économie",
+   "valeur": -1,
+   "citation": "Les salariés qui le souhaitent travaillent sur quatre jours, sans réduction du temps de travail.",
+   "url": "https://attalpresident.fr/programme/mesures/semaine-quatre-jours",
+   "date_source": "2026-09-29"
+  },
+  {
+   "question_id": 58,
+   "question": "Un service civique obligatoire d'un an doit être instauré pour tous les jeunes Français.",
+   "theme": "Éducation",
+   "valeur": 1,
+   "citation": "Gabriel Attal veut que chaque jeune, avant 25 ans, donne un mois de son temps aux autres, au pays ou à la collectivité. Ce mois prendra la forme d'un service civique obligatoire.",
+   "url": "https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes",
+   "date_source": "2026-10-10"
+  },
+  {
+   "question_id": 59,
+   "question": "Les normes environnementales imposées aux agriculteurs français doivent être allégées pour rester compétitifs.",
+   "theme": "Agriculture",
+   "valeur": 1,
+   "citation": "La méthode tient en deux règles : pas d'interdiction sans solution, pas de surtransposition des normes européennes.",
+   "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+   "date_source": "2026-06-04"
   },
   {
    "question_id": 62,
@@ -168,5 +204,11 @@
    "url": "https://www.franceinfo.fr/societe/ivg/video-ivg-dans-la-constitution-nous-avons-une-dette-morale-envers-toutes-les-femmes-qui-ont-souffert-dans-leur-chair-declare-gabriel-attal_6403840.html",
    "date_source": "2024-03-04"
   }
- ]
+ ],
+ "programme": {
+  "publie": true,
+  "date": "2026-12-10",
+  "url": "https://doc.attal.app/programme.pdf",
+  "description": "« Prenons un temps d'avance, ma vision pour la France », PDF 72 p. (créé le 10/12/2026) + 224 fiches mesures datées sur attalpresident.fr/programme/mesures/ (page programme mise à jour le 20/12/2026)."
+ }
 }
